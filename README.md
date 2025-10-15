@@ -3,6 +3,7 @@
 - Date: 10/11
 
 This is my first markdown notebook.
+Add some additional comments here. 
 
 I can make a numbered list:
 1. item1
